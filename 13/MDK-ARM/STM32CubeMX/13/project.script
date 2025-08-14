@@ -1,0 +1,5 @@
+load STM32F405RGTx
+project name STM32CubeMX
+project toolchain "MDK-ARM V5"
+project path "C:\Users\Administrator\Desktop\0813\13\MDK-ARM\STM32CubeMX\13"
+SetCopyLibrary "copy only"
